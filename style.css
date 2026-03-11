@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(253, 255, 235);
+    border: 10px;
+    padding: auto;
+    outline: auto;
+    justify-content: center;
+    height: 350;
+    width: 750;
+}
